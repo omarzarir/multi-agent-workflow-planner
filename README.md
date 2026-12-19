@@ -1,4 +1,4 @@
-﻿# Multi-Agent Workflow Planner for a Startup Accelerator
+# Multi-Agent Workflow Planner for a Startup Accelerator
 
 A CrewAI-based multi-agent system that takes a startup profile (or just an industry) and produces a validated, investor-ready **pitch deck outline** through collaboration between a **Research Agent**, a **Funding Advisor**, a **Pitch Coach** and a **Quality Review Agent**, with ChromaDB memory, a feedback loop, structured traceability and a Streamlit dashboard.
 
@@ -72,7 +72,7 @@ flowchart LR
 | Quality Review Agent | scores 7 criteria, lists issues by slide, drives the loop | change the deck itself |
 
 ## 8. Workflow explanation
-Founder input â†’ Research â†’ Funding (context: research) â†’ Pitch draft (context: research + funding) â†’ Review â†’ [refine â†’ review]Ã—â‰¤2 â†’ validated final deck. Details: [docs/workflow.md](docs/workflow.md).
+Founder input → Research → Funding (context: research) → Pitch draft (context: research + funding) → Review → [refine → review]×≤2 → validated final deck. Details: [docs/workflow.md](docs/workflow.md).
 
 ## 9. Feedback mechanism
 After each draft, the rubric computes a score (weights: research 20, market relevance 15, funding 15, pitch structure 20, consistency 10, missing information 10, unsupported claims 10). Below the threshold (default 80) the review issues are sent back to the Pitch Coach as a refine task. After 2 refinements the loop stops and the best version is kept with status `completed_below_threshold`. The UI shows original vs refined decks.
@@ -112,7 +112,7 @@ The four images below are real captures of the running app from the Linux build 
 | ![Dashboard](docs/screenshots/16_dashboard_after_runs.png) | ![Workflow](docs/screenshots/15_workflow_visualisation_trace.png) |
 | Dashboard after three workflow runs | Workflow visualisation and agent timeline |
 | ![Feedback](docs/screenshots/12_feedback_original_vs_refined.png) | ![Memory](docs/screenshots/14_chromadb_memory_management.png) |
-| Original vs refined deck (74.5 â†’ 100.0) | ChromaDB memory, searched per startup |
+| Original vs refined deck (74.5 → 100.0) | ChromaDB memory, searched per startup |
 
 ## 16. Testing
 ```bash
@@ -138,25 +138,25 @@ Live research tools (web search with citations), verified and dated funding data
 ### Repository structure
 ```
 multi-agent-workflow-planner/
-â”œâ”€â”€ app.py  run_demo.py  requirements.txt  .env.example  .gitignore  pytest.ini
-â”œâ”€â”€ agents/         research_agent.py funding_agent.py pitch_agent.py review_agent.py llm.py offline_content.py
-â”œâ”€â”€ tasks/          research_task.py funding_task.py pitch_task.py review_task.py
-â”œâ”€â”€ orchestration/  crew.py workflow.py feedback.py
-â”œâ”€â”€ memory/         vector_store.py retrieval.py
-â”œâ”€â”€ monitoring/     logger.py trace_visualizer.py
-â”œâ”€â”€ reports/        builder.py pdf_generator.py docx_generator.py
-â”œâ”€â”€ models/         schemas.py
-â”œâ”€â”€ utils/          config.py helpers.py funding_catalog.py
-â”œâ”€â”€ tests/          test_agents.py test_workflow.py test_memory.py test_ui.py conftest.py
-â”œâ”€â”€ docs/           architecture.md workflow.md INSTALL_WINDOWS.md FINAL_REPORT.md SCREENSHOTS.md GITHUB.md screenshots/
-â””â”€â”€ data/           funding_catalog.json samples/ (profiles + sample outputs)
+├── app.py  run_demo.py  requirements.txt  .env.example  .gitignore  pytest.ini
+├── agents/         research_agent.py funding_agent.py pitch_agent.py review_agent.py llm.py offline_content.py
+├── tasks/          research_task.py funding_task.py pitch_task.py review_task.py
+├── orchestration/  crew.py workflow.py feedback.py
+├── memory/         vector_store.py retrieval.py
+├── monitoring/     logger.py trace_visualizer.py
+├── reports/        builder.py pdf_generator.py docx_generator.py
+├── models/         schemas.py
+├── utils/          config.py helpers.py funding_catalog.py
+├── tests/          test_agents.py test_workflow.py test_memory.py test_ui.py conftest.py
+├── docs/           architecture.md workflow.md INSTALL_WINDOWS.md FINAL_REPORT.md SCREENSHOTS.md GITHUB.md screenshots/
+└── data/           funding_catalog.json samples/ (profiles + sample outputs)
 ```
 ### Verification checklist
 | Check | How |
 |---|---|
 | App starts | `streamlit run app.py` prints Local URL; page loads |
 | Agents collaborate | `python run_demo.py` shows 4 handoffs and `Status: completed` |
-| Feedback loop | original < 80, refined â‰¥ 80, "Refinements used 1 / 2" |
+| Feedback loop | original < 80, refined ≥ 80, "Refinements used 1 / 2" |
 | Memory persists | restart the app: chunk count unchanged |
 | Isolation | `pytest tests/test_memory.py -k isolation` |
 | Reports | download PDF + DOCX from *Reports and Downloads* and open them |
