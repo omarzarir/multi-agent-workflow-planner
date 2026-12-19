@@ -1,0 +1,200 @@
+[
+  {
+    "attempt": 0,
+    "review": {
+      "criterion_scores": {
+        "research_completeness": 20.0,
+        "market_relevance": 15.0,
+        "funding_suitability": 15.0,
+        "pitch_structure": 12.0,
+        "information_consistency": 10.0,
+        "missing_information": 0.0,
+        "unsupported_claims": 2.5
+      },
+      "criterion_max": {
+        "research_completeness": 20.0,
+        "market_relevance": 15.0,
+        "funding_suitability": 15.0,
+        "pitch_structure": 20.0,
+        "information_consistency": 10.0,
+        "missing_information": 10.0,
+        "unsupported_claims": 10.0
+      },
+      "overall": 74.5,
+      "threshold": 80.0,
+      "passed": false,
+      "issues": [
+        {
+          "severity": "high",
+          "criterion": "missing_information",
+          "message": "Deck does not list missing business information (team credentials, financials, traction)",
+          "slide": null
+        },
+        {
+          "severity": "high",
+          "criterion": "unsupported_claims",
+          "message": "Unsupported claim without source/assumption tag: 'AgriTech is a fast-growing market'",
+          "slide": 5
+        },
+        {
+          "severity": "high",
+          "criterion": "unsupported_claims",
+          "message": "Unsupported claim without source/assumption tag: 'Rapidly growing revenue'",
+          "slide": 12
+        },
+        {
+          "severity": "high",
+          "criterion": "unsupported_claims",
+          "message": "Unsupported claim without source/assumption tag: 'Strong team with relevant experience'",
+          "slide": 13
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 1 'Cover' has fewer than 3 key points",
+          "slide": 1
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 2 'Problem Statement' has fewer than 3 key points",
+          "slide": 2
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 3 'Proposed Solution' has fewer than 3 key points",
+          "slide": 3
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 4 'Product Overview' has fewer than 3 key points",
+          "slide": 4
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 5 'Market Opportunity' has fewer than 3 key points",
+          "slide": 5
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 6 'Target Customers' has fewer than 3 key points",
+          "slide": 6
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 7 'Competitor Analysis' has fewer than 3 key points",
+          "slide": 7
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 8 'Business Model' has fewer than 3 key points",
+          "slide": 8
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 9 'Revenue Strategy' has fewer than 3 key points",
+          "slide": 9
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 10 'Marketing and Growth Strategy' has fewer than 3 key points",
+          "slide": 10
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 11 'Funding Requirements' has fewer than 3 key points",
+          "slide": 11
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 12 'Financial Projections and Assumptions' has fewer than 3 key points",
+          "slide": 12
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 13 'Team Overview' has fewer than 3 key points",
+          "slide": 13
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 14 'Roadmap' has fewer than 3 key points",
+          "slide": 14
+        },
+        {
+          "severity": "medium",
+          "criterion": "pitch_structure",
+          "message": "Slide 15 'Investment Proposal' has fewer than 3 key points",
+          "slide": 15
+        },
+        {
+          "severity": "medium",
+          "criterion": "missing_information",
+          "message": "Fewer than 3 explicit assumptions are stated",
+          "slide": null
+        },
+        {
+          "severity": "medium",
+          "criterion": "missing_information",
+          "message": "Team and Financial Projections slides must carry [PLACEHOLDER]/[ASSUMPTION] tags for unknown data",
+          "slide": null
+        }
+      ],
+      "unsupported_claims": [
+        "AgriTech is a fast-growing market",
+        "Rapidly growing revenue",
+        "Strong team with relevant experience"
+      ],
+      "missing_information": [],
+      "summary": "Overall quality score 74.5/100 against a threshold of 80. 21 issue(s) found (4 high). Reviewer commentary: Overall quality score 74.5/100 against a threshold of 80.0. 21 issue(s) found (4 high)."
+    }
+  },
+  {
+    "attempt": 1,
+    "review": {
+      "criterion_scores": {
+        "research_completeness": 20.0,
+        "market_relevance": 15.0,
+        "funding_suitability": 15.0,
+        "pitch_structure": 20.0,
+        "information_consistency": 10.0,
+        "missing_information": 10.0,
+        "unsupported_claims": 10.0
+      },
+      "criterion_max": {
+        "research_completeness": 20.0,
+        "market_relevance": 15.0,
+        "funding_suitability": 15.0,
+        "pitch_structure": 20.0,
+        "information_consistency": 10.0,
+        "missing_information": 10.0,
+        "unsupported_claims": 10.0
+      },
+      "overall": 100.0,
+      "threshold": 80.0,
+      "passed": true,
+      "issues": [],
+      "unsupported_claims": [],
+      "missing_information": [
+        "Team credentials: founder names, roles, prior experience and advisors",
+        "Financial model: revenue forecast, burn rate, runway and unit economics",
+        "Traction evidence: pilot users, letters of intent, customer interviews",
+        "Market size: a sourced TAM/SAM/SOM figure",
+        "Named, verified competitors with sources",
+        "Legal and IP status (incorporation, licences, IP ownership)"
+      ],
+      "summary": "Overall quality score 100.0/100 against a threshold of 80. 0 issue(s) found (0 high). Reviewer commentary: Overall quality score 100.0/100 against a threshold of 80.0. 0 issue(s) found (0 high)."
+    }
+  }
+]

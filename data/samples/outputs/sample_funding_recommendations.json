@@ -1,0 +1,94 @@
+{
+  "funding_strategy": "KrishiLink is seeking $250,000 at the 'MVP' stage. Combine non-dilutive support (government/grants) and low-cost infrastructure credits with accelerator or seed-investor outreach; check each programme's current terms before applying.",
+  "opportunities": [
+    {
+      "name": "BIRAC funding programmes",
+      "organisation": "Biotechnology Industry Research Assistance Council (BIRAC)",
+      "category": "Grant",
+      "eligibility": "Not verified in this catalog. Check the official programme page for current eligibility rules.",
+      "application_process": "Apply through the official programme page; confirm the current call/cycle there.",
+      "url": "https://birac.nic.in/",
+      "relevance": "Fit signals from the founder profile: stage 'MVP', location 'Guwahati, Assam, India', industry 'AgriTech'. Programme type: Public-sector grants for biotech-related innovation. Catalog match score 6.5.",
+      "verification_status": "catalog_unverified",
+      "verified_on": null,
+      "source": "data/funding_catalog.json (compiled 2026-12-19; URL not live-checked)"
+    },
+    {
+      "name": "NABARD agri-sector initiatives",
+      "organisation": "National Bank for Agriculture and Rural Development (NABARD)",
+      "category": "Government",
+      "eligibility": "Not verified in this catalog. Check the official programme page for current eligibility rules.",
+      "application_process": "Apply through the official programme page; confirm the current call/cycle there.",
+      "url": "https://www.nabard.org/",
+      "relevance": "Fit signals from the founder profile: stage 'MVP', location 'Guwahati, Assam, India', industry 'AgriTech'. Programme type: Development-finance institution for agriculture and rural sectors. Catalog match score 6.5.",
+      "verification_status": "catalog_unverified",
+      "verified_on": null,
+      "source": "data/funding_catalog.json (compiled 2026-12-19; URL not live-checked)"
+    },
+    {
+      "name": "Startup India Seed Fund Scheme",
+      "organisation": "Government of India (DPIIT / Startup India)",
+      "category": "Government",
+      "eligibility": "Not verified in this catalog. Check the official programme page for current eligibility rules.",
+      "application_process": "Apply through the official programme page; confirm the current call/cycle there.",
+      "url": "https://seedfund.startupindia.gov.in/",
+      "relevance": "Fit signals from the founder profile: stage 'MVP', location 'Guwahati, Assam, India', industry 'AgriTech'. Programme type: Government seed-stage support scheme. Catalog match score 5.0.",
+      "verification_status": "catalog_unverified",
+      "verified_on": null,
+      "source": "data/funding_catalog.json (compiled 2026-12-19; URL not live-checked)"
+    },
+    {
+      "name": "Y Combinator batch application",
+      "organisation": "Y Combinator",
+      "category": "Accelerator",
+      "eligibility": "Not verified in this catalog. Check the official programme page for current eligibility rules.",
+      "application_process": "Apply through the official programme page; confirm the current call/cycle there.",
+      "url": "https://www.ycombinator.com/apply",
+      "relevance": "Fit signals from the founder profile: stage 'MVP', location 'Guwahati, Assam, India', industry 'AgriTech'. Programme type: Equity-based startup accelerator. Catalog match score 3.0.",
+      "verification_status": "catalog_unverified",
+      "verified_on": null,
+      "source": "data/funding_catalog.json (compiled 2026-12-19; URL not live-checked)"
+    },
+    {
+      "name": "Techstars accelerator programmes",
+      "organisation": "Techstars",
+      "category": "Accelerator",
+      "eligibility": "Not verified in this catalog. Check the official programme page for current eligibility rules.",
+      "application_process": "Apply through the official programme page; confirm the current call/cycle there.",
+      "url": "https://www.techstars.com/accelerators",
+      "relevance": "Fit signals from the founder profile: stage 'MVP', location 'Guwahati, Assam, India', industry 'AgriTech'. Programme type: Equity-based, mentorship-driven accelerators. Catalog match score 3.0.",
+      "verification_status": "catalog_unverified",
+      "verified_on": null,
+      "source": "data/funding_catalog.json (compiled 2026-12-19; URL not live-checked)"
+    },
+    {
+      "name": "AWS Activate",
+      "organisation": "Amazon Web Services",
+      "category": "Cloud Credits",
+      "eligibility": "Not verified in this catalog. Check the official programme page for current eligibility rules.",
+      "application_process": "Apply through the official programme page; confirm the current call/cycle there.",
+      "url": "https://aws.amazon.com/activate/",
+      "relevance": "Fit signals from the founder profile: stage 'MVP', location 'Guwahati, Assam, India', industry 'AgriTech'. Programme type: Cloud infrastructure credits and technical support for startups. Catalog match score 3.0.",
+      "verification_status": "catalog_unverified",
+      "verified_on": null,
+      "source": "data/funding_catalog.json (compiled 2026-12-19; URL not live-checked)"
+    },
+    {
+      "name": "Microsoft for Startups Founders Hub",
+      "organisation": "Microsoft",
+      "category": "Cloud Credits",
+      "eligibility": "Not verified in this catalog. Check the official programme page for current eligibility rules.",
+      "application_process": "Apply through the official programme page; confirm the current call/cycle there.",
+      "url": "https://www.microsoft.com/en-us/startups",
+      "relevance": "Fit signals from the founder profile: stage 'MVP', location 'Guwahati, Assam, India', industry 'AgriTech'. Programme type: Cloud credits and technical/business resources. Catalog match score 3.0.",
+      "verification_status": "catalog_unverified",
+      "verified_on": null,
+      "source": "data/funding_catalog.json (compiled 2026-12-19; URL not live-checked)"
+    }
+  ],
+  "notes": [
+    "No funding amounts are stated: none were verified.",
+    "'catalog_unverified' means the URL comes from a curated list and was not live-checked.",
+    "'illustrative' means a category of funder, not a specific named programme."
+  ]
+}

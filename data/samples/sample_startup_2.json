@@ -1,0 +1,12 @@
+{
+  "name": "PayNest",
+  "industry": "Fintech",
+  "description": "PayNest offers instant micro-loans to street vendors through a mobile wallet, using their daily sales history instead of collateral.",
+  "problem": "Street vendors cannot access affordable short-term credit from banks and rely on informal lenders.",
+  "solution": "A wallet that scores vendors on sales history and offers transparent instant small loans with fair pricing.",
+  "target_audience": "Street vendors and market traders in large cities",
+  "location": "Bengaluru, India",
+  "business_model": "Origination fee on loans plus a small wallet transaction fee",
+  "stage": "Prototype",
+  "funding_requirement_usd": 400000
+}

@@ -1,0 +1,12 @@
+{
+  "name": "KrishiLink",
+  "industry": "AgriTech",
+  "description": "KrishiLink is a mobile platform that connects smallholder farmers in North-East India directly with local buyers and gives them localised crop-price and agronomy advice in regional languages.",
+  "problem": "Smallholder farmers sell through multiple intermediaries, lack transparent price information and receive little timely agronomy advice, which reduces their income.",
+  "solution": "A mobile-first marketplace and advisory app that shows nearby buyer prices, enables direct sales and delivers voice-based crop advice in Assamese, Bengali and Hindi.",
+  "target_audience": "Smallholder farmers and farmer-producer groups in Assam and neighbouring states, plus local retailers and food processors who buy produce",
+  "location": "Guwahati, Assam, India",
+  "business_model": "Small transaction fee on completed sales plus a subscription for buyers who want verified supply and analytics",
+  "stage": "MVP",
+  "funding_requirement_usd": 250000
+}

@@ -1,0 +1,66 @@
+{
+  "industry_overview": "KrishiLink operates in AgriTech in Guwahati, Assam, India. Agriculture technology applies software, data and logistics to farming and agri-supply chains. The startup focuses on: KrishiLink is a mobile platform that connects smallholder farmers in North-East India directly with local buyers and gives them localised crop-price and agronomy advice in regional languages.",
+  "market_trends": [
+    "Growing use of smartphones among farmers enables digital advisory and marketplace services",
+    "Interest in traceability and direct farm-to-buyer supply chains",
+    "Climate variability is increasing demand for data-driven crop planning",
+    "Public and private programmes are encouraging agri-digitisation"
+  ],
+  "market_opportunity": "The opportunity is to address this problem: Smallholder farmers sell through multiple intermediaries, lack transparent price information and receive little timely agronomy advice, which reduces their income. Serving Smallholder farmers and farmer-producer groups in Assam and neighbouring states, plus local retailers and food processors who buy produce in Guwahati, Assam, India with: A mobile-first marketplace and advisory app that shows nearby buyer prices, enables direct sales and delivers voice-based crop advice in Assamese, Bengali and Hindi. The size of the opportunity is not quantified here and must be sourced.",
+  "target_audience": "Primary audience: Smallholder farmers and farmer-producer groups in Assam and neighbouring states, plus local retailers and food processors who buy produce. Location focus: Guwahati, Assam, India. Business model context: Small transaction fee on completed sales plus a subscription for buyers who want verified supply and analytics.",
+  "competitors": [
+    {
+      "name": "[To be named by founder] Large agri-input and marketplace platforms",
+      "category": "Established platform",
+      "strengths": "Scale, brand and capital",
+      "weaknesses": "Often generic; limited hyper-local support",
+      "verified": false
+    },
+    {
+      "name": "[To be named by founder] Other agritech startups in the region",
+      "category": "Direct competitor",
+      "strengths": "Domain focus and agility",
+      "weaknesses": "Limited reach and funding",
+      "verified": false
+    },
+    {
+      "name": "[To be named by founder] Traditional mandi / middleman networks",
+      "category": "Incumbent channel",
+      "strengths": "Trust, relationships and cash liquidity",
+      "weaknesses": "Opaque pricing; low transparency",
+      "verified": false
+    },
+    {
+      "name": "[To be named by founder] Government advisory and e-marketplace portals",
+      "category": "Public alternative",
+      "strengths": "Credibility and free access",
+      "weaknesses": "Slow updates; poor UX",
+      "verified": false
+    }
+  ],
+  "pain_points": [
+    "Smallholder farmers sell through multiple intermediaries, lack transparent price information and receive little timely agronomy advice, which reduces their income.",
+    "Farmers often depend on intermediaries and lack transparent price information",
+    "Limited access to timely, localised agronomy advice",
+    "Post-harvest losses caused by weak storage and transport links",
+    "Difficulty accessing formal credit and inputs"
+  ],
+  "business_opportunities": [
+    "Hyper-local advisory in regional languages",
+    "Fair-price discovery connecting farmers to buyers",
+    "Bundled input financing with partners",
+    "Aggregation to reduce logistics cost"
+  ],
+  "sources": [
+    "Founder-provided startup profile (primary input)",
+    "Built-in qualitative sector template (agents/offline_content.py) - not an external source"
+  ],
+  "limitations": [
+    "No live web, database or market-size source was queried; there are no market statistics in this report",
+    "Competitor entries are CATEGORIES, not verified companies; the founder must name and verify real competitors",
+    "Trends are qualitative and drawn from a generic sector template; confirm each with a cited source",
+    "Findings reflect the founder's own description of the problem and audience",
+    "Prior-session memory for this startup was retrieved and considered as context"
+  ],
+  "data_status": "OFFLINE DEMO MODE - no live data sources were queried."
+}
