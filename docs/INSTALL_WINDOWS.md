@@ -193,3 +193,12 @@ The screenshots in `docs/screenshots/` were captured on Linux from the real runn
 | `sqlite3`/Chroma errors after crashing | close all Python processes; delete `data\chroma` (memory resets) |
 | Antivirus quarantines files in `.venv` | add the project folder to exclusions and reinstall |
 | Very slow first run with `EMBEDDING_BACKEND=default` | one-time ~80 MB model download; use `hash` for offline |
+
+## Findings from a real Windows 11 install (Python 3.12.10)
+
+- Use `py -3.12 -m venv .venv` from inside the project folder (CrewAI needs Python below 3.14). Check `pwd` first: a venv created in `C:\Windows\system32` is the wrong place.
+- If activation is blocked: `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`.
+- Live Gemini needs `crewai[google-genai]` (already in `requirements.txt`) and a model your key can use. `gemini-2.5-flash-lite` returned a 404 for a new key; `LLM_MODEL=gemini/gemini-3.5-flash-lite` worked and is now the repo default.
+- Put the key only in `.env` (never in the terminal command line, a screenshot or chat). `.env` is git-ignored.
+- Silence CrewAI's first-run trace prompt (about 25 s): `$env:CREWAI_TRACING_ENABLED = "false"`.
+- Keyless web search is flaky: on the test machine only the `yahoo` backend returned usable links. The workflow continues and reports when no sources were obtained.

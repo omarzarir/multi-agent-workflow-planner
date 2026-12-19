@@ -3,7 +3,7 @@
 A CrewAI-based multi-agent system that takes a startup profile (or just an industry) and produces a validated, investor-ready **pitch deck outline** through collaboration between a **Research Agent**, a **Funding Advisor**, a **Pitch Coach** and a **Quality Review Agent**, with ChromaDB memory, a feedback loop, structured traceability and a Streamlit dashboard.
 
 > **Read this first - what is real and what is simulated.**
-> The default `LLM_PROVIDER=offline` uses a *deterministic stand-in LLM* so the project runs with no API key and no cost. In that mode there is **no live market research** and the content is template-based from the founder's own profile. The full orchestration (CrewAI agents/tasks/context handoffs, ChromaDB memory, rubric scoring, feedback loop, logging, reports, UI) is real and tested. The real-LLM path (`openai`, `gemini`, `anthropic`, `groq`, `ollama`) is implemented but **has not been tested against a live provider** in my build environment (no key available). Funding URLs come from a curated catalog and are **not live-verified**.
+> The default `LLM_PROVIDER=offline` uses a *deterministic stand-in LLM* so the project runs with no API key and no cost. In that mode there is **no live market research** and the content is template-based from the founder's own profile. The full orchestration (CrewAI agents/tasks/context handoffs, ChromaDB memory, rubric scoring, feedback loop, logging, reports, UI) is real and tested. The real-LLM path (openai, gemini, anthropic, groq, ollama) is implemented; it has been run live with **Google Gemini (`gemini-3.5-flash-lite`) on Windows 11** together with live web search. The other providers are untested. Funding URLs come from a curated catalog and are not live-verified.
 
 ## 1. Project overview
 Founders in an accelerator each get a team of role-based AI agents. The agents exchange real task outputs sequentially, a reviewer scores the result against a rubric, and the Pitch Coach refines the deck (maximum 2 refinements) until it passes.
@@ -28,14 +28,15 @@ Early-stage founders need market research, funding guidance and a coherent pitch
 | Structured JSONL logging + Python `logging` + Plotly visualisations | Implemented |
 | Streamlit app, 10 pages, sample startup, validation | Implemented |
 | PDF + DOCX export of 5 report types | Implemented |
-| Real-LLM providers via CrewAI `LLM` | Implemented, **untested with a live key** |
+| Real-LLM providers via CrewAI `LLM` | Implemented; run live with Gemini on Windows 11 (CLI score 95.0, UI score 97.5); other providers untested |
 | LangSmith tracing | **Not implemented** (planned); local logging is complete on its own |
-| Live web research / verified funding data | **Not implemented** (planned) |
+| Live web search (keyless `ddgs`) | Implemented and run live; backends are flaky and snippets are not fact-checked |
+| Verified, dated funding database | **Not implemented** (planned); catalog URLs are not live-checked |
 
 ## 5. Technology stack
 | Technology | Why it is used | Cost |
 |---|---|---|
-| Python 3.11-3.13 | language (tested on 3.13) | free |
+| Python 3.11-3.13 | language (tested on 3.12.10 on Windows 11 and 3.13 on Linux; CrewAI needs <3.14) | free |
 | CrewAI 1.15.54 | role-based agents, tasks and context passing | free / open source |
 | Streamlit 1.68.0 | fast dashboard UI | free |
 | ChromaDB 1.5.9 | local persistent vector store | free |
@@ -117,7 +118,7 @@ Captured from the actually running application (browser pages) and from real com
 ```bash
 python -m pytest -v
 ```
-**Actual result in my build environment (Linux, Python 3.13.x): 54 passed** (log: [docs/test_results.txt](docs/test_results.txt)). Coverage: each agent, sequential communication, shared-context transfer, feedback loop and the 2-refinement cap, score calculation, memory store/retrieve/persist/isolate, error handling and fallbacks, invalid inputs, PDF/DOCX generation for all five report types, and every Streamlit page via Streamlit's `AppTest`. Not covered: live LLM providers, Windows, real-browser interaction beyond the screenshot run, load/performance.
+**Actual results: 61 passed on Windows 11 (Python 3.12.10) and 61 passed on Linux (Python 3.13); the web-search tests use mocked results** (earlier 54-test log: [docs/test_results.txt](docs/test_results.txt)). Coverage: each agent, sequential communication, shared-context transfer, feedback loop and the 2-refinement cap, score calculation, memory store/retrieve/persist/isolate, error handling and fallbacks, invalid inputs, PDF/DOCX generation for all five report types, and every Streamlit page via Streamlit's `AppTest`. Not covered: LLM providers other than Gemini, Python 3.11, the MiniLM embedding path, real-browser automation, load/performance. A real-world report with Windows screenshots: docs/FINAL_REPORT_Syed_Omar_Zarir.pdf.
 
 ## 17. Challenges and trade-offs
 - **One Crew per stage vs one big Crew:** per-stage crews give precise logs, retries and an insertable review loop, at the cost of not using CrewAI's single-run abstraction. Dependencies still use real `Task(context=...)`.
@@ -136,7 +137,7 @@ Live research tools (web search with citations), verified and dated funding data
 ---
 ### Repository structure
 ```
-startup-accelerator-ai/
+multi-agent-workflow-planner/
 ├── app.py  run_demo.py  requirements.txt  .env.example  .gitignore  pytest.ini
 ├── agents/         research_agent.py funding_agent.py pitch_agent.py review_agent.py llm.py offline_content.py
 ├── tasks/          research_task.py funding_task.py pitch_task.py review_task.py
@@ -176,4 +177,4 @@ With a live provider, `WEB_SEARCH=auto` makes the Research Agent receive search-
 (keyless `ddgs` package). The report's `web_sources` are exactly what was retrieved; the LLM cannot add URLs, and a
 competitor is marked `verified` only if a retrieved snippet names it. Snippets are not fact-checked: confirm figures at
 the cited URLs. If search fails the workflow continues and the report says no sources were obtained.
-**Status:** the search code is covered by mocked tests only; live search and live LLM calls have not been run by the author.
+**Status:** the search code is covered by mocked tests only; live search and live Gemini calls were run on Windows 11 (see the report in docs/). Search backends are unreliable (only `yahoo` returned usable links on the test machine). Quality scores measure structure and claim hygiene, not accuracy; the live run's reviewer still flagged an unsupported market-size claim.
